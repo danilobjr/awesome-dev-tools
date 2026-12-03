@@ -3,6 +3,10 @@
 ## Table of Contents
 
 - [AI](#ai)
+  - [Harness](#harness)
+  - [Orchestration](#orchestration)
+  - [Skills](#skills)
+  - [Tools](#tools)
 - [Bash](#bash)
 - [CSS](#css)
 - [Editor](#editor)
@@ -14,7 +18,6 @@
 - [Node](#node)
   - [DOCs](#docs)
   - [Functional Programming](#functional-programming)
-  - [Git](#git)
   - [Images](#images)
   - [Package Managers](#package-managers)
   - [Types](#types)
@@ -27,6 +30,8 @@
   - [UI](#ui)
   - [Components](#components)
 - [shadcn-ui](#shadcn-ui)
+  - [Blocks](#blocks)
+  - [Extensions](#extensions)
 - [Tailwind](#tailwind)
 - [Typescript](#typescript)
 - [Version Managers](#version-managers)
@@ -73,7 +78,8 @@
 ## CSS
 
 - [clsx](https://github.com/lukeed/clsx) - A tiny (239B) utility for constructing `className` strings conditionally
-- [cva](https://github.com/joe-bell/cva) - Class Variance Authority (it works seamlessly with [Tailwindcss](#tailwind))
+- [cva](https://github.com/joe-bell/cva) - Class Variance Authority
+  - **Note:** Works with [Tailwind CSS](#tailwind).
 
 ---
 
@@ -98,7 +104,9 @@
 
 ## Git
 
-- [gitignore](https://github.com/msfeldstein/gitignore) - Automatically fetch github's excellent .gitignore files for any of your new projects. [Official gitignore repo](https://github.com/github/gitignore)
+- [git-split-diffs](https://github.com/banga/git-split-diffs) - GitHub style split (side by side) diffs with syntax highlighting in your terminal.
+- [gitignore](https://github.com/msfeldstein/gitignore) - Automatically fetch github's excellent .gitignore files for any of your new projects.
+  - **Note:** See also the [official GitHub gitignore repository](https://github.com/github/gitignore).
 - [husky](https://github.com/typicode/husky) - Modern native Git hooks made easy
 
 ---
@@ -142,10 +150,6 @@
 - [ts-belt](https://github.com/mobily/ts-belt) - 🔧 Fast, modern, and practical utility library for FP in TypeScript
 - [ts-pattern](https://github.com/gvergnaud/ts-pattern) - The exhaustive Pattern Matching library for TypeScript, with smart type inference
 
-### Git
-
-- [get-split-diffs](https://github.com/banga/git-split-diffs) - Syntax highlighted side-by-side diffs in your terminal
-
 ### Images
 
 - [sharp](https://github.com/lovell/sharp) - High performance Node.js image processing, the fastest module to resize JPEG, PNG, WebP, AVIF and TIFF images. Uses the libvips library
@@ -160,7 +164,8 @@
 - [ts-essentials](https://github.com/ts-essentials/ts-essentials) - All essential TypeScript types in one place
 - [type-fest](https://github.com/sindresorhus/type-fest) - A collection of essential TypeScript types
 - [zod](https://github.com/colinhacks/zod) - TypeScript-first schema validation with static type inference
-- [Typescript to Zod](https://transform.tools/typescript-to-zod) - Convert TypeScript type to Zod schema (their other tools: https://transform.tools/)
+- [Typescript to Zod](https://transform.tools/typescript-to-zod) - Convert TypeScript type to Zod schema
+  - **Note:** See also the other converters on [Transform](https://transform.tools/).
   
 ### Utilities
  
@@ -181,7 +186,7 @@
 ## Prettier Plugins
 
 - [@ianvs/prettier-plugin-sort-imports](https://github.com/ianvs/prettier-plugin-sort-imports) - An opinionated but flexible prettier plugin to sort import statements
-- [prettier-plugin-tailwindcss](https://github.com/tailwindlabs/prettier-plugin-tailwindcss) - A prettier plugin to sort imports in typescript and javascript files by the provided RegEx order
+- [prettier-plugin-tailwindcss](https://github.com/tailwindlabs/prettier-plugin-tailwindcss) - A Prettier v3+ plugin for Tailwind CSS v3.0+ that automatically sorts classes based on [our recommended class order](https://tailwindcss.com/blog/automatic-class-sorting-with-prettier#how-classes-are-sorted).
 
 ---
 
@@ -191,7 +196,7 @@
 
 - [react-hookz](https://github.com/react-hookz/web) - React hooks done right, for browser and SSR
 - [usehooks-ts](https://github.com/juliencrn/usehooks-ts) - React hook library, ready to use, written in Typescript
-- [Mantine Hooks](https://mantine.dev/getting-started/) - This is a UI library, but look for hooks in the **hooks** section!
+- [Mantine Hooks](https://mantine.dev/hooks/package/) - A collection of 50+ hooks for state and UI management
 
 ### Routing
 
@@ -201,20 +206,22 @@
 
 More UI stuff on [shadcn-ui](#shadcn-ui) section.
 
-- [heroui](https://github.com/heroui-inc/heroui) - 🚀 Beautiful, fast and modern React UI library. (Previously NextUI)
+- [heroui](https://github.com/heroui-inc/heroui) - 🚀 Beautiful, fast and modern React UI library.
+  - **Note:** Previously known as NextUI.
 - [radix-ui](https://www.radix-ui.com/) - An open source component library optimized for fast development, easy maintenance, and accessibility. Just import and go—no configuration required
 
 ### Components
 
 - [cmdk](https://github.com/pacocoursey/cmdk) - Fast, unstyled command menu React component
-- [react-wraper-balancer](https://github.com/shuding/react-wrap-balancer) - Simple React Component That Makes Titles More Readable **Or just use CSS: text-wrap: balance**
+- [react-wrap-balancer](https://github.com/shuding/react-wrap-balancer) - Simple React Component That Makes Titles More Readable
+  - **Note:** You can also use CSS `text-wrap: balance`.
 - [vaul](https://github.com/emilkowalski/vaul) - A drawer component for React
 
 ---
 
 ## shadcn-ui
 
-- [shadcn/ui](https://ui.shadcn.com/docs/components/input) - Beautifully designed components that you can copy and paste into your apps. Accessible. Customizable. Open Source
+- [shadcn/ui](https://ui.shadcn.com/) - Composable, accessible components with thoughtful defaults. Build your own component library with code you can customize, extend, and make your own.
 
 ### Blocks
 
@@ -224,21 +231,28 @@ More UI stuff on [shadcn-ui](#shadcn-ui) section.
 
 ### Extensions
 
-- [aceternity-ui](https://ui.aceternity.com) - Copy paste the most trending components and use them in your websites without having to worry about styling and animations. _Highlights: Bento Grid, Card Stack, Code Block, Evervault Card, File Upload, Glowing Effect, Link Preview, Placeholders and Vanish Input, Sidebar, Signup Form, Stateful Button, and Tracing Beam_.
-- [kibo](https://github.com/haydenbleasel/kibo) - A custom registry of composable, accessible and open source shadcn/ui components. _Highlights: Dialog Stack_.
-- [motion-primitives](https://github.com/ibelick/motion-primitives) - 👀 UI kit to make beautiful, animated interfaces, faster. Customizable. Open Source. _Highlights: almost everything_.
-- [originui](https://github.com/origin-space/originui) - 👀 Origin UI is an extensive collection of copy-and-paste components for quickly building application UIs. Powered by Tailwind CSS and React. _Highlights: Avatar, Badge, Banner, Breadcrumb, Button, Calendar/Date picker, Checkbox, Dialog, Dropdown, File upload, Event calendar, Input (mask, tags, with kbd, etc), Notification, Pagination, Popover (tour, notifications, steps, etc), Radio, Select (includes multiselect, listbox, etc), Slider, Stepper, Switch, Table, Tabs, Textarea (includes characters left counter, autogrowing), Timeline, and Tooltip_. New docs link: https://coss.com/origin
-- [rigidui](https://github.com/fgrreloaded/rigidui) - Building enterprise-grade React components with uncompromising quality. _Highlights: **Draggable Dashboard**, File Uploader, **Guided Tour**, File Explorer, **Image Loader**, Infinite Scroll, **Location Picker**, **Multi-Step Form**, **Password Strength Meter**, Smart Form, and Smart Search_.
-- [shadcn-extension](https://github.com/BelkacemYerfa/shadcn-extension) - An open source component collection , that extends your ui library , built using shadcn component. _Highlights: Multi Select, Smart DateTime Input, Tags Input, File Upload_.
+- [Aceternity UI](https://ui.aceternity.com/) - Aceternity UI is a React component library with 200+ copy-paste components, blocks, and landing page templates built with Tailwind CSS and Motion.
+  - **Highlights:** Bento Grid, Card Stack, Code Block, Evervault Card, File Upload, Glowing Effect, Link Preview, Placeholders and Vanish Input, Sidebar, Signup Form, Stateful Button, and Tracing Beam.
+- [Kibo UI](https://github.com/shadcnblocks/kibo) - Kibo UI is a custom registry of composable, accessible and open source components designed for use with [shadcn/ui](https://ui.shadcn.com/).
+  - **Highlights:** Dialog Stack.
+- [motion-primitives](https://github.com/ibelick/motion-primitives) - Beautifully designed, easy-to-integrate motion components for engineers and designers, built with [motion](https://motion.dev/) and [Tailwind CSS](https://tailwindcss.com/).
+  - **Highlights:** Almost everything.
+- [Origin UI](https://coss.com/origin) - An extensive collection of copy-and-paste components for quickly building app UIs. Free, open-source, and ready to drop into your projects.
+  - **Highlights:** Avatar, Badge, Banner, Breadcrumb, Button, Calendar/Date picker, Checkbox, Dialog, Dropdown, File upload, Event calendar, Input (mask, tags, with kbd, etc), Notification, Pagination, Popover (tour, notifications, steps, etc), Radio, Select (includes multiselect, listbox, etc), Slider, Stepper, Switch, Table, Tabs, Textarea (includes characters left counter, autogrowing), Timeline, and Tooltip.
+- [rigidui](https://github.com/fgrreloaded/rigidui) - A collection of enterprise-grade UI components for React and Next.js applications, built on top of shadcn/ui.
+  - **Highlights:** **Draggable Dashboard**, File Uploader, **Guided Tour**, File Explorer, **Image Loader**, Infinite Scroll, **Location Picker**, **Multi-Step Form**, **Password Strength Meter**, Smart Form, and Smart Search.
+- [shadcn-extension](https://github.com/BelkacemYerfa/shadcn-extension) - An open source component collection, that extends your ui library, built using shadcn component.
+  - **Highlights:** Multi Select, Smart DateTime Input, Tags Input, File Upload.
 
 ---
 
 ## Tailwind
 
-- [prettier-plugin-tailwindcss](https://github.com/tailwindlabs/prettier-plugin-tailwindcss) - A prettier plugin to sort imports in typescript and javascript files by the provided RegEx order
+See also `prettier-plugin-tailwindcss` under [Prettier Plugins](#prettier-plugins) and Tailwind CSS IntelliSense under [VS Code](#vs-code).
+
 - [tailwind-merge](https://github.com/dcastil/tailwind-merge) - Merge Tailwind CSS classes without style conflicts
-- [Tailwind CSS IntelliSense](https://marketplace.visualstudio.com/items?itemName=bradlc.vscode-tailwindcss) - Intelligent Tailwind CSS tooling for VS Code
-- DEPRECATED - ~[tailwindcss-animate](https://github.com/jamiebuilds/tailwindcss-animate) - A Tailwind CSS plugin for creating beautiful animations~ (tw v3 only)
+- [tailwindcss-animate](https://github.com/jamiebuilds/tailwindcss-animate) - A Tailwind CSS plugin for creating beautiful animations
+  - **Note:** Deprecated; Tailwind CSS v3 only.
 - [tailwindcss-scoped-preflight](https://github.com/Roman86/tailwindcss-scoped-preflight) - To avoid style conflicts (CSS collisions/interference side effects) when using Tailwind CSS with other UI libraries like Antd, Vuetify etc
 - [tailwind-gradient-mask-image](https://github.com/juhanakristian/tailwind-gradient-mask-image) - Tailwind CSS plugin for adding mask-image with a linear-gradient on a HTML element
 - [tw-animate-css](https://github.com/wombosvideo/tw-animate-css) - TailwindCSS v4.0 compatible replacement for [tailwindcss-animate](https://github.com/jamiebuilds/tailwindcss-animate)
@@ -247,7 +261,8 @@ More UI stuff on [shadcn-ui](#shadcn-ui) section.
 
 ## Typescript
 
-- [@total-typescript/tsconfig](https://github.com/total-typescript/tsconfig) - The simplest way to set up your tsconfig.json. Based on [TSConfig Cheat Sheet](https://www.totaltypescript.com/tsconfig-cheat-sheet)
+- [@total-typescript/tsconfig](https://github.com/total-typescript/tsconfig) - The simplest way to set up your tsconfig.json.
+  - **Note:** Based on the [TSConfig Cheat Sheet](https://www.totaltypescript.com/tsconfig-cheat-sheet).
 - [tsc-alias](https://github.com/justkey007/tsc-alias) - Replace alias paths with relative paths after typescript compilation
 - [tsx](https://github.com/privatenumber/tsx) - ⚡️ TypeScript Execute | The easiest way to run TypeScript in Node.js
 
