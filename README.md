@@ -169,6 +169,7 @@
   
 ### Utilities
  
+- [@clack/prompts](https://github.com/bombshell-dev/clack/tree/main/packages/prompts) - Effortlessly build beautiful command-line apps 🪄
 - [ms](https://github.com/vercel/ms) - Tiny millisecond conversion utility
 - [only-allow](https://github.com/pnpm/only-allow) - Force a specific package manager to be used on a project
 - [radash](https://github.com/sodiray/radash) - Functional utility library - modern, simple, typed, powerful
